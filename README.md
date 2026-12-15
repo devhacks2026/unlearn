@@ -41,6 +41,12 @@ Unlearn uses **Google's Gemini API** to turn studying into an interactive conver
 | TypeScript | Google Gemini API | Database planned |
 | Vite + Tailwind CSS | Google GenAI SDK | |
 
+## Project Demonstration
+
+YouTube Link: https://www.youtube.com/watch?v=zAV18mfWhXA
+
+DevPost Submission Link: https://devpost.com/software/unlearn-iqfez6
+
 ## ⚙️ Getting Started
 
 **1. Clone the repository and install dependencies**
